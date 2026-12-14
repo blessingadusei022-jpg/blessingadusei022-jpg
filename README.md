@@ -2,41 +2,66 @@
 
 ### Aspiring Python Developer | Backend Development
 
-I'm an aspiring software developer based in Ghana, building practical projects with Python and strengthening my foundations in backend development.
+I'm a Python developer in training based in Ghana, focused on building practical command-line applications and developing strong backend programming fundamentals.
 
-I enjoy turning ideas into working applications, solving problems through code, and learning how to write software that is clear, reliable, and maintainable.
+I enjoy solving problems with code, learning how applications manage data, and improving programs through testing, debugging, and clear structure.
 
-## 👩🏽‍💻 What I'm Working On
+## About Me
 
-- Building Python applications with functions, object-oriented programming, and file handling.
-- Working with JSON to store and manage application data.
-- Improving input validation, error handling, and application structure.
-- Growing my software development skills through hands-on projects.
+- 🌱 Currently strengthening my Python and backend development skills.
+- 🧩 Practising object-oriented programming, functions, validation, and error handling.
+- 💾 Learning how to work with files and JSON for data persistence.
+- 🎯 Interested in Python development and software engineering internship opportunities.
 
-## 🛠️ Skills & Technologies
+## Technical Skills
 
-- **Language:** Python
-- **Concepts:** Object-Oriented Programming (OOP), functions, conditionals, loops, exception handling
-- **Data storage:** JSON, file handling
-- **Tools:** Git, GitHub, PyCharm
+| Area | Skills |
+| --- | --- |
+| Programming | Python |
+| Python fundamentals | Functions, loops, conditionals, exception handling |
+| Programming concepts | Object-oriented programming (OOP) |
+| Data handling | JSON, file handling |
+| Developer tools | Git, GitHub, PyCharm |
 
-## 🚀 Featured Projects
+## Featured Projects
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Python Banking CLI System](https://github.com/blessingadusei022-jpg/Python_Banking_CLI_system) | A command-line banking application with account management, authentication, deposits, withdrawals, transfers, and transaction history. | Python, OOP, JSON |
-| [Student Grading System](https://github.com/blessingadusei022-jpg/student_grading_system) | A program that calculates student grades and saves results for later use. | Python, JSON, exception handling |
-| [Number Guessing Game](https://github.com/blessingadusei022-jpg/number-guessing-game) | A number guessing game featuring difficulty levels, score tracking, and input validation. | Python, JSON |
+### 1. Python Banking CLI System
+A command-line banking simulation with account creation, login, deposits, withdrawals, balance checks, transaction history, PIN changes, and transfers.
 
-## 🎯 Career Focus
+**Built with:** Python, OOP, JSON, file handling
 
-I'm currently focused on growing into a **Python / Backend Developer** role and looking for internship opportunities where I can contribute, learn from experienced developers, and gain real-world software development experience.
+[View project and source code](https://github.com/blessingadusei022-jpg/Python_Banking_CLI_system)
 
-## 📫 Connect
+### 2. Student Grading System
+A Python application that accepts student names and scores, calculates grades, validates input, and stores results in a JSON file.
+
+**Built with:** Python, functions, conditionals, JSON, exception handling
+
+[View project and source code](https://github.com/blessingadusei022-jpg/student_grading_system)
+
+### 3. Number Guessing Game
+A command-line game with easy, medium, and hard difficulty levels, attempt tracking, score calculation, and saved results.
+
+**Built with:** Python, loops, functions, random, JSON
+
+[View project and source code](https://github.com/blessingadusei022-jpg/number-guessing-game)
+
+## What I'm Learning Next
+
+- Writing and running tests for Python applications.
+- Working with APIs and databases.
+- Building backend applications with Python.
+- Improving Git workflows and collaborative development.
+
+## Career Goal
+
+I'm working towards a Python / Backend Developer role and seeking an internship where I can contribute to real projects, learn from experienced developers, and continue growing as a software developer.
+
+## Connect
 
 - GitHub: [@blessingadusei022-jpg](https://github.com/blessingadusei022-jpg)
 - Location: Ghana
 
 ---
 
-*Always learning. Always building. One project at a time.*
+*Learning by building, improving one project at a time.*
